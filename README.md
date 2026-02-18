@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Celion Chile - Website de Próxima Apertura
 
-## Getting Started
+Este es el repositorio oficial del sitio web de **Celion Chile**, una plataforma diseñada para presentar la llegada de la marca al país, enfocada en el bienestar celular y la longevidad.
 
-First, run the development server:
+## 🚀 Tecnologías Principales
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Framework**: [Next.js 16 (App Router)](https://nextjs.org/)
+- **Lenguaje**: [TypeScript](https://www.typescriptlang.org/)
+- **UI & Estilizado**:
+  - [Material UI (MUI) v7](https://mui.com/)
+  - [Emotion](https://emotion.sh/) (Engine de estilizado)
+- **Fuentes**: Montserrat y Raleway (vía `next/font`)
+- **Gestión de Paquetes**: `pnpm`
+
+## 🏗️ Estructura del Proyecto
+
+```text
+src/
+├── app/              # Rutas, layouts y metadatos (SEO)
+├── components/       # Componentes de React reutilizables
+│   ├── layout/       # Header, Footer, etc.
+│   └── sections/     # Secciones específicas de la landing (Hero, Longevity)
+├── Theme/            # Configuración de colores, tipografía y overrides de MUI
+├── ThemeRegistry/    # Registro y proveedor del tema para Next.js App Router
+└── assets/           # Imágenes y logos locales
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📏 Estándares de Desarrollo
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+El proyecto sigue reglas estrictas para mantener un código limpio y profesional:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1.  **Comillas Simples**: Se utilizan estrictamente comillas simples (`'`) para strings en JS/TS. Las comillas dobles (`"`) se reservan para atributos JSX y archivos JSON.
+2.  **Principios SOLID**: Cada componente tiene una única responsabilidad.
+3.  **MUI v7 Standards**: Uso de las últimas APIs de Material UI, incluyendo el sistema de `Grid` optimizado (`size` prop).
+4.  **SEO & Accesibilidad**: Metadatos dinámicos configurados en `layout.tsx` y uso de `next/image` para optimización automática de imágenes.
 
-## Learn More
+## 🔧 Configuración y Desarrollo
 
-To learn more about Next.js, take a look at the following resources:
+### Requisitos
+- Node.js 18+
+- pnpm
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Instalación
+```bash
+pnpm install
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Ejecución en Desarrollo
+```bash
+pnpm dev
+```
 
-## Deploy on Vercel
+### Build para Producción
+```bash
+pnpm build
+pnpm start
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📄 Licencia
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Este proyecto es privado para uso de Celion Chile.
